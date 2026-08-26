@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AeroX — The Future of Performance</title>
+  <meta name="description" content="Experience the fluid engineering and striking design of AeroX, showcased through an interactive, scroll-driven cinematic experience.">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="loader-logo">AeroX</div>
+      <div class="loader-bar-container">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <div class="loader-text">Caching frames for seamless playback: <span id="loaderPercent">0%</span></div>
+    </div>
+  </div>
+
+  <!-- Glass Navigation -->
+  <header class="main-header">
+    <a href="#" class="logo">AeroX</a>
+    <nav class="nav-links">
+      <a href="#hero" class="nav-link">Overview</a>
+      <a href="#scroll-section" class="nav-link">Design</a>
+      <a href="#features" class="nav-link">Features</a>
+      <a href="#specs" class="nav-link">Specs</a>
+    </nav>
+    <a href="#order" class="btn btn-primary">Pre-Order</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-badge">Next Generation</div>
+      <h1 class="hero-title">PRECISION<br><span class="gradient-text">IN MOTION.</span></h1>
+      <p class="hero-subtitle">Scroll down to initiate system sequence and explore details in 360° space.</p>
+      <div class="scroll-indicator">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+        <span>Scroll to Explore</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-driven Showcase Section -->
+  <section id="scroll-section" class="scroll-showcase">
+    <!-- Sticky Canvas Container -->
+    <div class="sticky-container">
+      <canvas id="productCanvas"></canvas>
+      
+      <!-- Scrolling Overlay Text Callouts -->
+      <div class="scroll-trigger" id="trigger1">
+        <div class="callout callout-left">
+          <span class="callout-tag">Aerodynamics</span>
+          <h2 class="callout-title">Sculpted by Wind</h2>
+          <p class="callout-desc">Every curve and contour is precision engineered to minimize drag and optimize air currents around the chassis.</p>
+        </div>
+      </div>
+      
+      <div class="scroll-trigger" id="trigger2">
+        <div class="callout callout-right">
+          <span class="callout-tag">Structure</span>
+          <h2 class="callout-title">Ultralight Alloy</h2>
+          <p class="callout-desc">Formed from carbon-reinforced space-grade composites, achieving unparalleled structural rigidity and lightness.</p>
+        </div>
+      </div>
+      
+      <div class="scroll-trigger" id="trigger3">
+        <div class="callout callout-left">
+          <span class="callout-tag">Power</span>
+          <h2 class="callout-title">Electric Pulse</h2>
+          <p class="callout-desc">Driven by a dual-motor powertrain yielding instantaneous torque response and high precision vector control.</p>
+        </div>
+      </div>
+
+      <div class="scroll-trigger" id="trigger4">
+        <div class="callout callout-center">
+          <span class="callout-tag">Final Form</span>
+          <h2 class="callout-title">Mastery Achieved</h2>
+          <p class="callout-desc">A perfect synthesis of artistic styling, cutting-edge software, and uncompromising performance engineering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Grid Section -->
+  <section id="features" class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Performance</span>
+        <h2 class="section-title">Built for the Extremes</h2>
+        <p class="section-subtitle">Experience a new standard of responsive handling, rapid energy distribution, and microsecond system controls.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="card-icon">⚡</div>
+          <h3 class="card-title">0.02s Reaction Time</h3>
+          <p class="card-desc">Advanced vectoring control computes road dynamics up to 1000 times per second for unparalleled safety and grip.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🌀</div>
+          <h3 class="card-title">Active Air Cooling</h3>
+          <p class="card-desc">Dynamic side vents open and close automatically based on thermal load to maintain peak operating temperatures.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🌌</div>
+          <h3 class="card-title">Quantum Core Tech</h3>
+          <p class="card-desc">Our proprietary software handles drive state telemetry and delivers real-time performance adjustments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spec Table Section -->
+  <section id="specs" class="specs-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Specifications</span>
+        <h2 class="section-title">Technical Specifications</h2>
+      </div>
+
+      <div class="specs-container glass-panel">
+        <div class="specs-row">
+          <div class="spec-label">Peak Power Output</div>
+          <div class="spec-value">750 kW (1,005 hp) equivalent</div>
+        </div>
+        <div class="specs-row">
+          <div class="spec-label">Acceleration (0-100 km/h)</div>
+          <div class="spec-value">1.89 seconds</div>
+        </div>
+        <div class="specs-row">
+          <div class="spec-label">Chassis Weight</div>
+          <div class="spec-value">1,420 kg (Carbon Composite)</div>
+        </div>
+        <div class="specs-row">
+          <div class="spec-label">Drag Coefficient</div>
+          <div class="spec-value">0.19 Cd</div>
+        </div>
+        <div class="specs-row">
+          <div class="spec-label">Max Battery Range</div>
+          <div class="spec-value">620 km (WLTP cycle)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pre-order Call To Action Section -->
+  <section id="order" class="cta-section">
+    <div class="cta-gradient-overlay"></div>
+    <div class="cta-content container">
+      <h2 class="cta-title">Are you ready to redefine your drive?</h2>
+      <p class="cta-desc">Pre-orders for the limited initial production run are now open. Secure your chassis allocation today.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-primary btn-large">Secure Allocation</a>
+        <a href="#" class="btn btn-secondary btn-large">Schedule Consult</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo">AeroX</div>
+        <p class="footer-tagline">Defining the next century of high-performance locomotion.</p>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-links-col">
+          <h4>Product</h4>
+          <a href="#">Design Details</a>
+          <a href="#">Power Systems</a>
+          <a href="#">Safety Architecture</a>
+        </div>
+        <div class="footer-links-col">
+          <h4>Company</h4>
+          <a href="#">Our Vision</a>
+          <a href="#">News & Press</a>
+          <a href="#">Careers</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AeroX Technologies Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
